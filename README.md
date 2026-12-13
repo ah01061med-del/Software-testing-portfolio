@@ -2,20 +2,18 @@
 
 Manual testing, test design, bug reporting, UI automation and API testing.
 
-## Manual testing
+## Guru99 Bank — team project (5 members)
 
-- Brand Store (e-commerce demo site): 300 test cases traced to an SRS, and 11 defects reported with steps to reproduce, expected vs actual and severity.
-- AwesomeQA store: registration and login test cases, positive and negative, plus 20 extra scenarios.
-- Checkout flow: happy path, quantity update, removal, invalid coupon, out-of-stock, negative quantity, multi-product.
+QA package for a net-banking demo application. 342 test cases (TC-001 to TC-342) traced to SRS v2.0 field and functional rules, 24 defects logged with severity, and a coverage report: 114 of 115 field rules and 43 of 49 functional rules covered.
 
-## UI automation
+## AwesomeQA — graduation project (Selenium automation)
 
-Java + Selenium WebDriver + TestNG using the Page Object Model. CheckoutPage holds the locators and actions. Seven test classes cover end-to-end checkout, quantity update and removal, invalid coupon, out-of-stock, negative quantity and adding two products. Run with `mvn test`.
+Java 25 + Selenium 4 + TestNG + Allure, built on the Page Object Model. 32 automated cases: 26 passed, 5 failed against known defects, 1 blocked. A 9-case smoke suite was also verified on Microsoft Edge. Includes a Postman collection for the Restful-Booker API with positive and negative tests.
 
-## API testing
+## Brand Store — manual testing practice
 
-Postman collection for Restful-Booker: 16 requests across Auth, Happy path and Negative tests, with assertions in each request.
+300 test cases traced to an SRS for a demo e-commerce site, and 11 defects reported with steps to reproduce, expected vs actual and severity.
 
 ## Skills
 
-Manual testing · Test case design · Bug reporting · Selenium · TestNG · Page Object Model · Java · Postman · SQL · Git
+Manual testing · Test case design · Bug reporting · Selenium WebDriver · TestNG · Page Object Model · Java · Postman · API testing · SQL · Git
